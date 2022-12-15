@@ -1,4 +1,5 @@
-## Welcome to the DNA Clicking Simulator official wiki!
+# Welcome to the DNA Clicking Simulator official wiki!
+## FAQ
 ### How to unlock Equations?
 You unlock your first equation automatically after you obtain your first electron. Then, for every equation, you have to manually buy them as upgrades.
 ### Why can't I unlock the fifth currency?
